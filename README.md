@@ -4,9 +4,9 @@
 
 <img src="https://files.catbox.moe/9upcec.png" width="200" align="left">
 
- ${\textsf{\color{#FF4B52}strife}}$ 　　 ${\textsf{\color{#0E0002}he/none}}$ 　 ${\textsf{\color{#0E0002}dbls dni}}$ <br>
- ${\textsf{\color{#0E0002}6w7}}$ 　 ${\textsf{\color{#FF4B52}infj}}$ 　  ${\textsf{\color{#FF4B52}dave strider kin}}$<br>
- ${\textsf{\color{#0E0002}bpnpd}}$ 　 ${\textsf{\color{#0E0002}iwec always}}$　 ${\textsf{\color{#FF4B52}w2i only}}$ 　　 
+ ${\textsf{\color{#E72A46}strife}}$ 　　 ${\textsf{\color{#0E0002}he/none}}$ 　 ${\textsf{\color{#0E0002}dbls dni}}$ <br>
+ ${\textsf{\color{#0E0002}6w7}}$ 　 ${\textsf{\color{#E72A46}infj}}$ 　  ${\textsf{\color{#E72A46}dave strider kin}}$<br>
+ ${\textsf{\color{#0E0002}bpnpd}}$ 　 ${\textsf{\color{#0E0002}iwec always}}$　 ${\textsf{\color{#E72A46}w2i only}}$ 　　 
 
 <details>
   <summary>ㅤυ´■ ﻌ ■`υ</summary>
