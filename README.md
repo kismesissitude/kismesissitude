@@ -11,7 +11,9 @@
 <details>
   <summary>ㅤυ´■ ﻌ ■`υ</summary>
 
- [fluffle](https://fluffle.cc/wack)ㅤ[matching](https://fluffle.cc/fudgetunnel)ㅤ[ata](https://davejade.atabook.org/)ㅤ[prns.cc](https://pronouns.cc/@chevelle) [list](https://listography.com/solluxcaptor) 
+ [fluffle](https://fluffle.cc/wack)ㅤ[matching](https://fluffle.cc/fudgetunnel)ㅤ[ata](https://davejade.atabook.org/)ㅤ[prns.cc](https://pronouns.cc/@chevelle)ㅤ[list](https://listography.com/solluxcaptor)ㅤ[lastfm](https://www.last.fm/user/charthurist)
+ <br>
+ i am not very social dont expect a reply from me
   
 </details>
 
